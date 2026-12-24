@@ -61,14 +61,15 @@ L'ensemble des machines virtuelles évolue dans le sous-réseau `192.168.69.0/24
 * Installation de Windows Server et promotion en Contrôleur de Domaine (AD DS).
 * Création du domaine `aymen.local` et mise en place des premiers comptes utilisateurs (un utilisateur dans le groupe `IT` et un utilisateur dans le groupe `HR`).
 * Installation de Sysmon (avec la configuration d'Olaf Hartong) et du Splunk Universal Forwarder pour transférer les journaux Windows (Security, Application, System) ainsi que les événements Sysmon vers Splunk.
+<img width="975" height="738" alt="image" src="https://github.com/user-attachments/assets/6e8c83ab-8993-4cac-a36a-c247f33bcd8d" />
+<img width="975" height="733" alt="image" src="https://github.com/user-attachments/assets/92147b01-5a29-4717-b4bd-c0ff6a537ba4" />
+
 
 ### 4. Déploiement du poste client et validation
 
 * Installation d'un poste Windows 10 et jonction au domaine `aymen.local`.
 * Déploiement de Sysmon et du Splunk Universal Forwarder sur le poste client.
 * Vérification dans l'interface Splunk de la bonne réception des logs en provenance du DC et du poste client.
-
-*\[À COMPLÉTER : Ajoute ici 1 ou 2 captures d'écran de Splunk montrant les logs reçus ou de ta console Active Directory\]*
 
 ## Prochaines étapes
 
